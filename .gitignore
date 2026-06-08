@@ -1,0 +1,10 @@
+.DS_Store
+local.properties
+*.iml
+.gradle/
+build/
+**/build/
+.idea/
+.kotlin/errors/
+**/.kotlin/
+captures/

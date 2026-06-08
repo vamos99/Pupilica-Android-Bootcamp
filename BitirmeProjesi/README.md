@@ -1,101 +1,52 @@
-# Bitirme Projesi - GetFood 🍔
+# GetFood Android App
 
-Modern Yemek Sipariş Uygulaması
+GetFood, Pupilica Android Bootcamp bitirme projesi olarak hazirlanan yemek
+siparis akisi uygulamasidir. Kullanici yemekleri listeler, detay sayfasindan
+sepete ekler, favorilerini yonetir, adres secimi yapar ve odeme ekranina ilerler.
 
----
+## Ozellikler
 
-![GetFood Banner](https://user-images.githubusercontent.com/123456789/placeholder-banner.png)
-
-## Proje Hakkında
-
-**GetFood**, kullanıcıların çeşitli yemekleri keşfedip, favorilerine ekleyip, sepetine atıp kolayca sipariş verebildiği modern ve kullanıcı dostu bir Android uygulamasıdır. Tasarımda Getir uygulamasından ilham alınmış, canlı mor tema ve sade arayüz ile geliştirilmiştir.
-
-- **Proje Adı (GitHub):** Bitirme-Projesi
-- **Platform:** Android (Kotlin)
-- **Mimari:** MVVM (ViewModel sınıfı olmadan, sade MVVM)
-- **API:** [Kasim Adalan Yemekler API](http://kasimadalan.pe.hu/yemekler/)
-
----
-
-## Özellikler
-
-- 🍽️ Yemekleri listeleme ve detaylarını görüntüleme
-- 🛒 Sepete ürün ekleme, adet değiştirme, sepeti temizleme
-- ❤️ Favorilere ekleme/çıkarma
-- 📦 Sipariş tamamlama ve ödeme ekranı
-- 📍 Adres yönetimi (adres ekle, sil, seç)
-- 👤 Kullanıcı girişi ve misafir modu
-- 🔔 Sepet badge güncelleme
-- Modern mor tema ve Getir tarzı UI
-
----
+- Yemek listesi ve detay sayfasi
+- Sepete ekleme, adet guncelleme ve sepet temizleme
+- Favorilere ekleme/cikarma
+- Adres ekleme, silme ve secme
+- Odeme ve profil ekranlari
+- Retrofit tabanli API entegrasyonu
 
 ## Ekranlar
 
-| Giriş | Ana Sayfa | Favoriler | Adresler | Sepet | Ödeme | Profil |
-|-------|-----------|-----------|----------|-------|-------|--------|
+| Giriş | Ana Sayfa | Favoriler | Adresler | Sepet | Odeme | Profil |
+| --- | --- | --- | --- | --- | --- | --- |
 | ![](docs/login.png) | ![](docs/home.png) | ![](docs/favorites.png) | ![](docs/address.png) | ![](docs/cart.png) | ![](docs/payment.png) | ![](docs/profile.png) |
 
----
+## Teknolojiler
 
-## Kullanılan Teknolojiler
-
-- **Kotlin**
-- **Retrofit & Gson** (API ve JSON işlemleri)
-- **Kotlin Coroutines** (asenkron işlemler)
-- **Glide** (görsel yükleme)
-- **SharedPreferences** (lokal veri saklama)
-- **Material Components** (modern UI)
-
----
+- Kotlin
+- Android XML layout
+- Retrofit ve Gson
+- Kotlin Coroutines
+- Glide
+- SharedPreferences
+- Material Components
 
 ## Kurulum
 
-1. Projeyi indirin:
-   ```bash
-   # Yöntem 1 - Tüm repo'yu klonlamak için:
-   git clone https://github.com/vamos99/Pupilica-Android-Bootcamp.git
-   cd Pupilica-Android-Bootcamp/BitirmeProjesi
+```bash
+git clone https://github.com/vamos99/Pupilica-Android-Bootcamp.git
+cd Pupilica-Android-Bootcamp/BitirmeProjesi
+```
 
-   # Yöntem 2 - Sadece BitirmeProjesi klasörünü indirmek için:
-   # 1. https://github.com/vamos99/Pupilica-Android-Bootcamp/tree/main/BitirmeProjesi adresine gidin
-   # 2. "Code" butonuna tıklayın
-   # 3. "Download ZIP" seçeneğini seçin
-   # 4. İndirilen ZIP dosyasını açın
-   ```
-2. Android Studio ile aç.
-3. Gerekirse `local.properties` dosyasını oluştur (otomatik oluşur).
-4. **Build > Clean Project** ve ardından **Run** ile uygulamayı başlat.
+1. Klasoru Android Studio ile acin.
+2. Gradle sync islemini tamamlayin.
+3. `local.properties` dosyasinin Android SDK yolunu gosterdiginden emin olun.
+4. Uygulamayi emulator veya fiziksel cihazda calistirin.
 
-> Not: API anahtarı gerektirmez, doğrudan çalışır.
+## Proje Notlari
 
----
+- API: Kasim Adalan yemekler servisi
+- Kullanici adi: `halil_kiyak`
+- Veri saklama: sepet/favori/adres gibi akislarda lokal yardimci siniflar
+- Mimari: activity tabanli sade Android proje yapisi
 
-## Proje Kuralları & Mimarisi
-
-- MVVM mimarisi (ViewModel sınıfı olmadan, sade)
-- Tüm API isteklerinde kullanıcı adı: `halil_kiyak`
-- Navigation: Standart Intent ile
-- Jetpack ViewModel, LiveData, Navigation Component **KULLANILMAZ**
-- Kodda gereksiz log/debug yok, sade ve okunaklı
-- Tüm renkler modern mor temaya uygun
-
----
-
-## Katkı Sağlamak
-
-1. Forkla & yeni bir branch oluştur
-2. Geliştirmeni yap
-3. Pull Request gönder
-
----
-
-## Lisans
-
-MIT
-
----
-
-**Vamos99 / Bitirme Projesi - GetFood**
-
-> Modern, sade ve işlevsel bir yemek sipariş deneyimi! 
+Bu proje egitim amaclidir; kimlik dogrulama, canli odeme, hata izleme ve
+production release surecleri kapsama dahil degildir.
